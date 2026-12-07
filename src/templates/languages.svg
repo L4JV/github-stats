@@ -86,4 +86,65 @@ div.ellipsis {
   display: flex;
   height: 8px;
   overflow: hidden;
-  background-color: rgba(110,
+  background-color: rgba(110, 118, 129, 0.4);
+  border-radius: 6px;
+  outline: 1px solid transparent;
+  margin-bottom: 1em;
+}
+
+#gh-dark-mode-only:target .progress {
+  background-color: rgba(110, 118, 129, 0.4);
+}
+
+.progress-item {
+  outline: 2px solid #393f47;
+  border-collapse: collapse;
+}
+
+#gh-dark-mode-only:target .progress-item {
+  outline: 2px solid #393f47;
+}
+
+.lang {
+  font-weight: 600;
+  margin-right: 4px;
+  color: #79c0ff;
+}
+
+#gh-dark-mode-only:target .lang {
+  color: #79c0ff;
+}
+
+.percent {
+  color: #8b949e;
+}
+
+#gh-dark-mode-only:target .percent {
+  color: #8b949e;
+}
+</style>
+<g>
+<rect x="5" y="5" id="background" />
+<g>
+<foreignObject x="21" y="17" width="318" height="176">
+<div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
+
+<h2>Languages Used (By File Size)</h2>
+
+<div>
+<span class="progress">
+{{ progress }}
+</span>
+</div>
+
+<ul>
+
+{{ lang_list }}
+
+</ul>
+
+</div>
+</foreignObject>
+</g>
+</g>
+</svg>
